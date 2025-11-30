@@ -1,9 +1,22 @@
-import React from "react";
+import Navbar from "../layouts-organisms/Navbar";
 
-export default function Home() {
+const Home = () => {
   return (
-    <div className="flex justify-center items-center min-h-screen text-white bg-gray-900">
-      <h1 className="text-3xl">Ini Halaman Home</h1>
+    <div>
+      {/* 2. Panggil komponen Navbar di bagian paling atas */}
+      <Navbar />
+
+      {/* Konten Halaman Home lainnya di bawah sini */}
+      <main>
+        <div className="hero-section">
+          {/* ... hero content ... */}
+          <h1 className="text-white text-center mt-10">
+            Selamat Datang di CHILL
+          </h1>
+        </div>
+      </main>
     </div>
   );
-}
+};
+
+export default Home;
