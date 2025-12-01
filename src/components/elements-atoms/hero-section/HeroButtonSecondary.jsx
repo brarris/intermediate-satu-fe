@@ -6,7 +6,7 @@ const HeroButtonSecondary = ({ onClick }) => {
     >
       <img
         id="info-icon"
-        src="/public/assets/svg/hero-section/info-icon.svg"
+        src="/assets/svg/hero-section/info-icon.svg"
         alt="an icon for detail info"
       />
       Selengkapnya
