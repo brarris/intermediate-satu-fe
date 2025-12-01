@@ -1,19 +1,17 @@
 import Navbar from "../layouts-organisms/Navbar";
+import HeroSection from "../layouts-organisms/HeroSection";
 
 const Home = () => {
   return (
     <div>
-      {/* 2. Panggil komponen Navbar di bagian paling atas */}
       <Navbar />
 
-      {/* Konten Halaman Home lainnya di bawah sini */}
+      {/* Panggil Hero Section di sini */}
+      <HeroSection />
+
       <main>
-        <div className="hero-section">
-          {/* ... hero content ... */}
-          <h1 className="text-white text-center mt-10">
-            Selamat Datang di CHILL
-          </h1>
-        </div>
+        {/* Konten section lainnya (Series list, dll) nanti di sini */}
+        <h1 className="text-black">Continue Watching Section</h1>
       </main>
     </div>
   );
